@@ -214,29 +214,47 @@ Si quieres asociar los scores a un trace existente en Langfuse, agrega `--trace-
 
 ## Ejemplos de Uso
 
-Tras configurar `.env` y activar el entorno virtual, con `PYTHONPATH=src` desde la raíz del proyecto (o desde `src/` importando `multi_agent_system`):
+Todo en terminal, desde la raíz del proyecto (`m3felipegarcia/`). Configura antes `.env`, crea o activa el entorno virtual y entra al directorio (si ya estás dentro del repo, omite el `cd`):
 
-### Consulta HR
-```python
-result = orchestrate("How many vacation days do I get per year?")
-# → 🟢 HR Agent: "Full-time employees receive 20 business days of paid annual leave..."
+```bash
+cd m3felipegarcia
+source .venv/bin/activate
 ```
 
-### Consulta Técnica
-```python
-result = orchestrate("My VPN is not connecting, how do I fix it?")
-# → 🔵 Tech Agent: "If you're unable to connect to the VPN, try: 1. Verify internet connection..."
+### Consulta HR (esperado: HR Agent)
+
+```bash
+python src/multi_agent_system.py --query "How many vacation days do I get per year?"
 ```
 
-### Consulta de Finanzas
-```python
-result = orchestrate("When is payroll processed each month?")
-# → 🟡 Finance Agent: "Payroll is processed on the last business day of each month..."
+### Consulta técnica (esperado: Tech Agent)
+
+```bash
+python src/multi_agent_system.py --query "My VPN is not connecting, how do I fix it?"
 ```
 
-Cada `result` incluye `query`, `agent`, `agent_label`, `answer` y `session_id`.
+### Consulta de finanzas (esperado: Finance Agent)
+
+```bash
+python src/multi_agent_system.py --query "When is payroll processed each month?"
+```
+
+El CLI imprime `agent_label`, la consulta y la respuesta. Si quieres el objeto completo (`query`, `agent`, `agent_label`, `answer`, `session_id`) en JSON, copia y pega:
+
+```bash
+PYTHONPATH=src python - <<'PY'
+import json
+from multi_agent_system import orchestrate
+
+r = orchestrate("How many vacation days do I get per year?")
+print(json.dumps(r, ensure_ascii=False, indent=2))
+PY
+```
 
 ### Evaluador standalone
+
+Mismo directorio y venv que arriba:
+
 ```bash
 python evaluator.py \
   --query "How many vacation days do I get?" \
