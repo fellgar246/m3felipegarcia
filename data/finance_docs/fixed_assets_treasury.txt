@@ -1,0 +1,59 @@
+FIXED ASSETS, CAPITALIZATION, AND DISPOSAL
+===========================================
+
+Effective Date: January 1, 2025
+Department: Finance
+
+1. CAPITALIZATION THRESHOLD
+----------------------------
+Purchases of tangible assets USD 5,000 or greater with useful life beyond one year are capitalized and depreciated according to the corporate policy class lives (e.g., laptops 3 years, servers 5 years).
+
+2. SOFTWARE CAPITALIZATION
+---------------------------
+Internal-use software development costs may be capitalized under ASC 350-40 when technical feasibility is established and management commits to funding; all others are expensed.
+
+3. ASSET TAGGING AND CUSTODIANSHIP
+-----------------------------------
+IT applies RFID or barcode tags at receipt. Custodians acknowledge custody quarterly; unlocated tags trigger investigation.
+
+4. DISPOSAL AND DATA SANITIZATION
+------------------------------------
+Retired assets must follow the secure disposal vendor process with serialized certificates of destruction. Finance removes assets from the subledger only after IT confirms wipe completion.
+
+5. PHYSICAL INVENTORY
+----------------------
+Wall-to-wall inventories occur every 18 months. Departments with variances exceeding 1% of net book value prepare remediation plans.
+
+6. CONTACT
+----------
+fixed-assets@company.com for transfers; it-asset-recovery@company.com for pickup scheduling.
+
+TREASURY, CASH MANAGEMENT, AND BANK ACCOUNTS
+============================================
+
+Effective Date: January 1, 2025
+Department: Finance (Treasury)
+
+1. BANK ACCOUNT OPENING
+-------------------------
+New bank accounts require CFO approval, documented signatory matrix, and dual control on initiation templates. No personal accounts may commingle company funds.
+
+2. WIRE TRANSFERS
+-------------------
+Domestic wires above USD 1 million require secondary callback verification to a pre-registered treasury voice number. Instructions received only by email are rejected.
+
+3. FOREIGN EXCHANGE
+---------------------
+Material exposures are hedged per the board-approved policy; operating units may not enter speculative FX positions.
+
+4. CASH CONCENTRATION
+---------------------
+Operating cash sweeps to concentration accounts occur daily. Notional pooling arrangements follow master agreement terms filed with Legal.
+
+5. INVESTMENT POLICY
+---------------------
+Short-term investments are limited to government money market funds and instruments rated AA- or better by approved rating agencies.
+
+6. CONTACT
+----------
+treasury@company.com for wire templates; controller@company.com for GL cash coding.

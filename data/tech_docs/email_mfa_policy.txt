@@ -1,0 +1,35 @@
+CORPORATE EMAIL, CALENDARS, AND MFA
+===================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. SUPPORTED CLIENTS
+--------------------
+Corporate email and calendar services are provided through Microsoft 365 or the approved equivalent tenant. Supported clients include Outlook desktop (Windows and macOS), Outlook mobile (managed devices), and the web client.
+
+Legacy POP or IMAP connections are disabled for security reasons unless explicitly approved by Information Security for a documented business exception.
+
+2. MULTI-FACTOR AUTHENTICATION (MFA)
+-------------------------------------
+All employees must enroll in MFA within 24 hours of account creation. Supported second factors include authenticator apps, hardware security keys, and approved SMS where policy allows.
+
+Employees must not approve MFA prompts they did not initiate. Repeated false approvals may result in account suspension pending security training.
+
+3. SHARED MAILBOXES AND DELEGATION
+----------------------------------
+Shared mailboxes are provisioned through the IT service catalog. Delegation of calendar edit rights requires manager approval for director-level calendars and above.
+
+Automated forwarding rules to external domains are blocked by default. Requests for time-bound forwarding require a ticket with business justification.
+
+4. PHISHING AND REPORTING
+-------------------------
+Suspicious messages should be reported using the "Report Phishing" add-in. The security team provides aggregate feedback but may not respond to every individual submission during high-volume campaigns.
+
+5. RETENTION AND E-DISCOVERY
+-----------------------------
+Email may be subject to legal hold. Do not delete messages related to active litigation or investigations once a hold notice has been distributed. IT enforces retention labels applied by Legal.
+
+6. CONTACT
+----------
+helpdesk@company.com or internal extension 1000 for mailbox and MFA issues.

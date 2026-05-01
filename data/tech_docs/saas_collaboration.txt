@@ -1,0 +1,63 @@
+SAAS ADMINISTRATION AND CLOUD APP GOVERNANCE
+=============================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. ADMIN ROLE MINIMIZATION
+--------------------------
+Production SaaS tenants must use just-in-time (JIT) admin elevation where the vendor supports it. Standing admin accounts require quarterly access reviews by application owners.
+
+2. SANDBOX VS PRODUCTION
+------------------------
+Sandboxes must not contain production personal data. Anonymized or synthetic data sets are approved by Privacy Engineering.
+
+3. INTEGRATION AND OAUTH CONSENT
+---------------------------------
+OAuth applications connecting to corporate identity must be registered in the enterprise app gallery. High-risk scopes (mail read, files read-all) require security architecture review.
+
+4. API KEYS AND SERVICE PRINCIPALS
+-----------------------------------
+Long-lived secrets must be stored in the corporate vault with automatic rotation policies. Keys embedded in source code repositories are prohibited and scanned by CI pipelines.
+
+5. LICENSE TRUE-UP
+-------------------
+True-up exercises occur each fiscal Q3. Business owners certify active user counts; Finance reconciles vendor invoices against entitlements.
+
+6. DEPROVISIONING
+-----------------
+HR terminations trigger automated deprovisioning workflows within one hour for standard applications; custom ERP roles may require manual validation within 24 hours.
+
+7. CONTACT
+----------
+saas-governance@company.com for tenant requests; helpdesk@company.com for access errors.
+
+COLLABORATION TOOLS AND EXTERNAL SHARING
+=========================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. TEAM AND CHANNEL NAMING
+--------------------------
+Teams and channels must follow the published taxonomy (BU-Project-Purpose) to support e-discovery searches.
+
+2. EXTERNAL GUEST ACCESS
+------------------------
+Guests receive time-bound invitations tied to a sponsor employee. Sponsors are accountable for guest activity and must recertify guests every 90 days.
+
+3. LINK SHARING DEFAULTS
+------------------------
+Default link types are "people in organization." Anyone-links require Information Owner approval documented in the ticket.
+
+4. DATA LOSS PREVENTION
+-----------------------
+DLP policies block uploads of payment card numbers and national identifier patterns to external drives. False positives may be overridden once per document by a data steward.
+
+5. RETENTION LABELS
+---------------------
+Teams associated with regulated products inherit retention labels from the compliance catalog; owners must not downgrade labels without Legal sign-off.
+
+6. CONTACT
+----------
+collab-admin@company.com for taxonomy exceptions; helpdesk@company.com for guest pass-through issues.

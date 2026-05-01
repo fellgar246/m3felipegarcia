@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "query": "How many vacation days do I get per year?",
+    "expected_agent": "hr_agent",
+    "category": "HR"
+  },
+  {
+    "id": 2,
+    "query": "What is the process for requesting new software installation?",
+    "expected_agent": "tech_agent",
+    "category": "Tech"
+  },
+  {
+    "id": 3,
+    "query": "How do I submit an expense report for a business trip?",
+    "expected_agent": "finance_agent",
+    "category": "Finance"
+  },
+  {
+    "id": 4,
+    "query": "What is the maternity and paternity leave policy?",
+    "expected_agent": "hr_agent",
+    "category": "HR"
+  },
+  {
+    "id": 5,
+    "query": "My VPN is not connecting, how do I fix it?",
+    "expected_agent": "tech_agent",
+    "category": "Tech"
+  },
+  {
+    "id": 6,
+    "query": "When is payroll processed each month?",
+    "expected_agent": "finance_agent",
+    "category": "Finance"
+  },
+  {
+    "id": 7,
+    "query": "How does the performance review cycle work?",
+    "expected_agent": "hr_agent",
+    "category": "HR"
+  },
+  {
+    "id": 8,
+    "query": "How do I reset my corporate password?",
+    "expected_agent": "tech_agent",
+    "category": "Tech"
+  },
+  {
+    "id": 9,
+    "query": "What is the maximum amount I can claim for a team lunch?",
+    "expected_agent": "finance_agent",
+    "category": "Finance"
+  },
+  {
+    "id": 10,
+    "query": "I need a new laptop, what is the process?",
+    "expected_agent": "tech_agent",
+    "category": "Tech"
+  },
+  {
+    "id": 11,
+    "query": "What are the rules regarding remote work and flexible hours?",
+    "expected_agent": "hr_agent",
+    "category": "HR"
+  },
+  {
+    "id": 12,
+    "query": "How do I raise a purchase order for a vendor?",
+    "expected_agent": "finance_agent",
+    "category": "Finance"
+  }
+]

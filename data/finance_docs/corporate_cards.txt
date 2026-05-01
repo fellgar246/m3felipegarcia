@@ -1,0 +1,35 @@
+CORPORATE CREDIT CARDS AND P-CARDS
+===================================
+
+Effective Date: January 1, 2025
+Department: Finance
+
+1. ELIGIBILITY
+--------------
+Corporate cards (P-cards) are issued to employees with purchasing responsibilities as approved by their director and the Card Program Office.
+
+2. ALLOWED CHARGES
+------------------
+Permitted expenses include small-dollar software subscriptions under the CIO-approved list, conference fees under USD 2,000, and pre-approved supplier charges where no purchase order exists.
+
+Personal expenses, cash advances, and split tender with personal cards are prohibited.
+
+3. RECEIPT REQUIREMENTS
+------------------------
+Itemized receipts are required for all charges over USD 75. Missing receipts must be declared through the exception workflow with a notarized affidavit after two occurrences in a rolling year.
+
+4. RECONCILIATION CYCLE
+------------------------
+Cardholders must reconcile transactions in the expense tool within five business days of statement close. Unreconciled items may trigger suspension of the card.
+
+5. CREDIT LIMITS AND MCC BLOCKS
+--------------------------------
+Per-transaction and monthly limits are set by role. Merchant category codes for gambling, adult entertainment, and cryptocurrency exchanges are blocked at the issuer level.
+
+6. LOST CARDS
+--------------
+Report lost or stolen cards immediately to the issuer's 24-hour line and notify cards@company.com so Corporate Accounting can reissue tokens in mobile wallets where supported.
+
+7. CONTACT
+----------
+cards@company.com for program rules; ap-help@company.com for coding disputes.

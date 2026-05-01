@@ -1,0 +1,33 @@
+BACKUP, RESTORE, AND FILE STORAGE STANDARDS
+=============================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. AUTHORITATIVE DATA LOCATIONS
+------------------------------
+Business records must reside in approved systems: SharePoint/OneDrive for collaboration, the ERP for financial records, and the document management system for executed contracts.
+
+Local "Downloads" folders and personal USB drives are not acceptable long-term repositories for corporate data.
+
+2. BACKUP FREQUENCY
+--------------------
+Server infrastructure is backed up incrementally every four hours with nightly consolidation to immutable object storage. SaaS applications use vendor-native backup where licensed.
+
+Individual laptop file restore from backup is a best-effort service; employees should sync critical documents to cloud locations.
+
+3. RESTORE REQUESTS
+--------------------
+Submit restore tickets specifying path, approximate last-known-good timestamp, and business justification. Restores exceeding 500 GB require director approval due to egress costs.
+
+4. RANSOMWARE RESPONSE
+----------------------
+If encryption-like behavior is suspected, disconnect from the network and call the security hotline. Do not pay ransoms; Legal and Security handle extortion communications.
+
+5. DATA CLASSIFICATION
+-----------------------
+Confidential and restricted data must not be stored in personal cloud accounts. DLP policies scan egress channels; policy violations generate alerts to managers and Security.
+
+6. CONTACT
+----------
+storage@company.com for quota increases; helpdesk@company.com for accidental deletion restores.

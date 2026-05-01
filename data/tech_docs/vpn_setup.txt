@@ -1,0 +1,75 @@
+VPN SETUP AND TROUBLESHOOTING GUIDE
+=====================================
+
+IT Support — Network Access
+Last Updated: March 2025
+
+OVERVIEW
+--------
+The company uses Cisco AnyConnect as the corporate VPN solution. All employees must use the VPN when accessing internal systems (Jira, Confluence, internal APIs, HR portal) from outside the office network.
+
+INSTALLATION
+------------
+1. Download the Cisco AnyConnect client from the IT self-service portal: it.company.com/downloads
+   - Windows: AnyConnect-win-4.10.x.pkg
+   - macOS: AnyConnect-macos-4.10.x.dmg
+   - Linux: AnyConnect-linux64-4.10.x.sh
+
+2. Run the installer and follow on-screen instructions. Accept all default settings.
+
+3. When installation completes, open Cisco AnyConnect from your applications folder.
+
+4. In the "Connect to" field, enter the VPN gateway address: vpn.company.com
+
+5. Click Connect. Enter your corporate credentials:
+   - Username: firstname.lastname (your email prefix)
+   - Password: Your Active Directory password
+   - MFA: Approve the Duo push notification on your phone.
+
+FIRST-TIME SETUP — MFA ENROLLMENT
+-----------------------------------
+If you have not enrolled in Duo MFA:
+1. Visit duo.company.com/enroll on a trusted device.
+2. Follow the enrollment wizard to register your smartphone.
+3. You will need Duo mobile app (available on iOS and Android).
+4. After enrollment, MFA is required for every VPN login.
+
+TROUBLESHOOTING COMMON ISSUES
+-------------------------------
+
+Issue: "Unable to connect to VPN server"
+- Verify you have an active internet connection.
+- Check that the server address is exactly: vpn.company.com (no trailing slash).
+- Temporarily disable your firewall or antivirus and retry.
+- If on a hotel or public Wi-Fi, some networks block VPN. Try a mobile hotspot.
+
+Issue: "Authentication failed"
+- Confirm your username is in the format firstname.lastname (not your full email).
+- Your AD password may have expired. Visit password.company.com to reset.
+- Ensure you are approving the Duo push on the correct enrolled device.
+
+Issue: "VPN connects but cannot reach internal sites"
+- Try disconnecting and reconnecting to the VPN.
+- Run: ping jira.company.com — if it times out, the issue is routing.
+- Check if a split-tunnel exception is needed. Open a ticket at helpdesk.company.com.
+
+Issue: "AnyConnect crashes on launch" (macOS)
+- This is a known issue on macOS Ventura 13.x. Apply the patch: it.company.com/patches/anyconnect-macos-fix
+- Alternatively, install OpenConnect as a temporary workaround (see it.company.com/kb/openconnect).
+
+CERTIFICATE ERRORS
+-------------------
+If you see a certificate warning on first connect:
+- The VPN certificate is issued by our internal CA. Click "Connect Anyway" on first use.
+- If the warning appears after that, report it to security@company.com as it may indicate a man-in-the-middle attack.
+
+DISCONNECTION POLICY
+---------------------
+The VPN automatically disconnects after 8 hours of inactivity. Sessions are logged for security audit purposes.
+
+SUPPORT
+-------
+IT Help Desk: helpdesk@company.com | ext. 1000
+Hours: Monday–Friday, 8 AM – 6 PM local time
+Emergency out-of-hours: +1-800-IT-HELP
+Self-service portal: it.company.com

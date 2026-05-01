@@ -1,0 +1,31 @@
+FINANCIAL CLOSE, REPORTING CALENDAR, AND AUDIT
+===============================================
+
+Effective Date: January 1, 2025
+Department: Finance
+
+1. MONTHLY CLOSE CALENDAR
+--------------------------
+Accounting close begins on calendar day two and must complete by business day six unless extended by the Controller during acquisitions or system migrations.
+
+All business units must submit accrual workbooks by close day three with supporting detail for material estimates.
+
+2. REVENUE RECOGNITION
+-----------------------
+Revenue is recognized in accordance with ASC 606 / IFRS 15 principles documented in the revenue policy handbook. Sales operations coordinates with Finance for contract reviews above USD 250,000 total contract value.
+
+3. INTERCOMPANY ELIMINATIONS
+-----------------------------
+Intercompany balances must reconcile to zero each month. Unexplained variances above USD 10,000 require a variance commentary filed in the consolidation tool.
+
+4. INTERNAL AUDIT AND SOX
+--------------------------
+Financial controls relevant to SOX are tested on a quarterly basis. Process owners must remediate deficiencies within agreed timelines or escalate to the Audit Committee.
+
+5. EXTERNAL AUDIT PBC LIST
+----------------------------
+The provided-by-client (PBC) list is distributed six weeks before fiscal year-end. Delays from a department may compress audit fieldwork and increase fees.
+
+6. CONTACT
+----------
+controller@company.com for close questions; internal-audit@company.com for control testing schedules.

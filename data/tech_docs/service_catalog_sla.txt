@@ -1,0 +1,32 @@
+SERVICE REQUEST CATALOG AND SLAS
+=================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. TICKET PRIORITIES
+--------------------
+- Priority 1 (Critical): Company-wide outage or security incident; target response 15 minutes, update every hour.
+- Priority 2 (High): Department-level impact; target response 1 business hour.
+- Priority 3 (Normal): Individual productivity impact; first response within 8 business hours.
+- Priority 4 (Low): General questions and minor enhancements; first response within 2 business days.
+
+2. STANDARD REQUEST TYPES
+--------------------------
+Common catalog items include new hire provisioning, software license assignment, distribution list changes, MFA reset with in-person verification, and hardware refresh scheduling.
+
+3. ESCALATION
+--------------
+If a ticket exceeds SLA without communication, employees may use the "Escalate" action in the portal, which notifies the duty manager and logs an audit entry.
+
+4. MAINTENANCE WINDOWS
+-----------------------
+Planned maintenance is announced at least five business days in advance unless emergency patching is required. Maintenance typically occurs Saturdays 02:00–06:00 local data center time.
+
+5. VENDOR AND CONTRACTOR ACCESS
+---------------------------------
+Third parties receive time-bound accounts tied to statements of work. Access automatically expires on the contract end date unless renewed by the sponsoring director.
+
+6. CONTACT
+----------
+For catalog navigation: itportal.internal.company.com. For SLA disputes: itservice-management@company.com.

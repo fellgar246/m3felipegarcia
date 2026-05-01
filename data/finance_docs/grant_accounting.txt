@@ -1,0 +1,29 @@
+GRANT ACCOUNTING AND COST REIMBURSEMENT FROM SPONSORS
+=======================================================
+
+Effective Date: January 1, 2025
+Department: Finance (Grants Administration)
+
+1. ALLOWABLE COSTS
+------------------
+Charges to sponsored awards must comply with 2 CFR 200 (Uniform Guidance) or donor restrictions where stricter. Unallowable costs include alcohol, entertainment, and fines.
+
+2. EFFORT CERTIFICATION
+-----------------------
+Principal investigators certify effort quarterly. Late certifications freeze new spending against the grant until resolved.
+
+3. SUBRECIPIENT MONITORING
+--------------------------
+Subawards require risk-based monitoring, including site visits or desk reviews for partners above USD 100,000 annual flow-through.
+
+4. INDIRECT COST RECOVERY
+-------------------------
+Facilities and administrative rates are negotiated with the cognizant agency. Departments may not waive indirect without Authorized Official approval.
+
+5. NO-COST EXTENSIONS
+---------------------
+Extension requests must be submitted 45 days before the current period of performance ends with sponsor-specific forms.
+
+6. CONTACT
+----------
+grants-accounting@company.com for coding; sponsored-programs@company.com for award setup.

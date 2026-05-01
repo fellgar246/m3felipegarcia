@@ -1,0 +1,78 @@
+INVOICING AND ACCOUNTS PAYABLE GUIDE
+======================================
+
+Finance Department — Accounts Payable
+Last Updated: March 2025
+
+OVERVIEW
+--------
+This guide explains how to submit invoices for payment, how vendors should send invoices to the company, and the accounts payable (AP) process from submission to payment.
+
+FOR EMPLOYEES — SUBMITTING VENDOR INVOICES FOR PAYMENT
+--------------------------------------------------------
+If you have received an invoice from a vendor that needs to be paid by the company:
+
+Step 1 — Verify the invoice:
+- Confirm the vendor and invoice are associated with an approved Purchase Order (PO).
+- Check that the invoice amount matches the PO amount. Discrepancies over $50 must be resolved before payment.
+
+Step 2 — Submit for payment:
+1. Log into the AP portal: finance.company.com/ap
+2. Click "+ New Invoice Submission."
+3. Upload the invoice PDF.
+4. Enter: vendor name, invoice number, invoice date, amount, currency.
+5. Select the corresponding PO number from the dropdown (required for invoices over $500).
+6. For invoices without a PO (under $500, pre-approved one-time purchases), select "No PO" and enter the GL code.
+7. Submit. Your manager will receive an approval request automatically for invoices over $1,000.
+
+Step 3 — Track payment status:
+- Check status at: finance.company.com/ap/my-submissions
+- Typical payment timelines (after approval): Net 30 for standard vendors; Net 15 for preferred vendors with early-pay discount agreements; Immediate for urgent payments with Finance Director approval.
+
+PURCHASE ORDERS (POs)
+----------------------
+Any purchase over $500 must have an approved PO before goods or services are received.
+
+To create a PO:
+1. Visit: finance.company.com/purchase-orders
+2. Enter vendor details, itemized description, expected cost, and delivery date.
+3. Submit for manager approval.
+4. Once approved, share the PO number with the vendor. Instruct them to include it on all invoices.
+
+Without a PO, Finance may delay or reject the invoice payment.
+
+FOR VENDORS — HOW TO SEND INVOICES TO THE COMPANY
+----------------------------------------------------
+Vendors must send invoices to: ap@company.com
+
+Invoice requirements:
+- Company legal name: [Company Legal Name, Inc.]
+- Your company's name and address.
+- Invoice number (unique, for your records).
+- Invoice date.
+- PO number provided by our procurement team.
+- Itemized list of goods/services, unit price, quantity, and total.
+- Payment terms (Net 30 unless otherwise agreed).
+- Banking details for wire transfer or ACH.
+
+Invoices missing PO numbers or not addressed to the correct legal entity will be returned to the sender.
+
+PAYMENT METHODS
+----------------
+- ACH / Bank Transfer (preferred): Fastest, free. Complete the vendor setup form: finance.company.com/vendor-setup
+- Check: Available but slower (10–15 business days). Only for vendors who cannot accept electronic payment.
+- Wire Transfer: For international vendors. Additional fee of $25 applies.
+- Credit Card: Available for recurring SaaS subscriptions under $10,000/year.
+
+EXPENSE ACCRUALS AND MONTH-END CLOSE
+--------------------------------------
+For month-end accounting, Finance needs to accrue for services received but not yet invoiced. If you know that a vendor has delivered services but hasn't sent an invoice yet, notify finance@company.com by the 25th of each month with:
+- Vendor name
+- Estimated amount
+- Service period
+
+CONTACT
+-------
+Accounts Payable: ap@company.com | ext. 1350
+AP portal: finance.company.com/ap
+PO creation: finance.company.com/purchase-orders

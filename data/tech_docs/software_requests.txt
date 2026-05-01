@@ -1,0 +1,77 @@
+SOFTWARE REQUEST AND INSTALLATION POLICY
+=========================================
+
+IT Support — Software Procurement
+Last Updated: January 2025
+
+OVERVIEW
+--------
+This policy covers the process for requesting, approving, and installing software on company devices. All software must go through the approval process — employees are NOT permitted to install unapproved software on company machines.
+
+WHY THIS POLICY EXISTS
+-----------------------
+- Security: Unapproved software may contain malware or vulnerabilities.
+- Licensing: The company is legally responsible for all software licenses on corporate devices.
+- Compliance: Certain industries require software inventories for audit purposes.
+
+APPROVED SOFTWARE CATALOG
+--------------------------
+Many standard tools are pre-approved and available for self-installation via the company software portal:
+- Portal URL: software.company.com
+- Browse the catalog and click "Install" — no approval needed for catalog items.
+
+Catalog includes: VS Code, JetBrains IDEs, Slack, Zoom, Chrome, Firefox, Docker Desktop, Postman, Git, Python, Node.js, and 80+ other tools.
+
+REQUESTING NEW SOFTWARE (NOT IN CATALOG)
+-----------------------------------------
+Step 1 — Submit a request:
+1. Visit: it.company.com/software-requests
+2. Fill in: software name, version, vendor, business justification, number of licenses needed, cost estimate (if known).
+3. Submit. You will receive a ticket number for tracking.
+
+Step 2 — Manager approval:
+- Requests above $0 require manager approval (an email is sent automatically).
+- Manager has 5 business days to approve or reject.
+
+Step 3 — IT Security review:
+- IT Security evaluates the software for vulnerabilities and license compliance.
+- Review takes 3–7 business days for standard software.
+- Enterprise or server-side software may take up to 20 business days.
+
+Step 4 — Procurement (if paid):
+- Finance processes the purchase order.
+- License key or download link is provided to the requester.
+
+Step 5 — Installation:
+- IT Help Desk or the employee installs the approved software.
+- Installation is logged in the asset management system.
+
+OPEN SOURCE SOFTWARE
+---------------------
+Open source software must still go through the request process because:
+- Some open source licenses are incompatible with commercial use.
+- The legal team reviews licenses (MIT, Apache 2.0 are generally fast-tracked; GPL requires review).
+
+Development dependencies (npm, pip packages, etc.) installed in project virtual environments or containers are exempt from this process if they are used only for development and not shipped to production.
+
+EMERGENCY/URGENT REQUESTS
+---------------------------
+For critical project needs, email: it-urgent@company.com with subject "URGENT: [Software Name]".
+Include your manager in CC. IT will fast-track the security review within 24 hours.
+
+PROHIBITED SOFTWARE
+--------------------
+The following categories are always prohibited on company devices:
+- Peer-to-peer file sharing applications (BitTorrent, LimeWire).
+- Personal cloud storage on company devices (personal Dropbox, personal Google Drive).
+- Remote access tools not approved by IT (AnyDesk, TeamViewer personal editions).
+- Cryptocurrency mining software.
+- Hacking or penetration testing tools unless explicitly approved for a security team member.
+
+Violations will be escalated to HR and may result in disciplinary action.
+
+SUPPORT
+-------
+Software catalog: software.company.com
+Request form: it.company.com/software-requests
+IT Help Desk: helpdesk@company.com | ext. 1000

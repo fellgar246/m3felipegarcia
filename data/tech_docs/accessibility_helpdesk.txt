@@ -1,0 +1,13 @@
+ACCESSIBILITY HELPDESK AND SPECIALTY ENDPOINTS
+===============================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+Employees who require screen-reader optimized builds or magnified display profiles should open a Priority 3 ticket tagged "Accessibility."
+
+Specialty endpoints for lab instruments or legacy ERP terminals must remain on segmented VLANs documented in the network registry.
+
+The helpdesk maintains a list of compatible VoIP headsets and hearing-aid compatible phone models; replacement requests follow the standard hardware refresh queue unless medically urgent.
+
+Contact helpdesk@company.com with subject line "Accessibility setup" for expedited triage within one business day.

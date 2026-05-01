@@ -1,0 +1,83 @@
+INFORMATION SECURITY POLICY
+============================
+
+IT Security — Compliance & Risk
+Last Updated: January 2025
+
+OVERVIEW
+--------
+This policy defines the security standards all employees, contractors, and third parties must follow to protect company data and systems. Compliance is mandatory. Violations may result in disciplinary action or termination.
+
+1. DATA CLASSIFICATION
+-----------------------
+All company data is classified into four tiers:
+- Public: Can be shared freely (marketing materials, public documentation).
+- Internal: For employees only (company wiki, internal announcements).
+- Confidential: Business-sensitive (financial data, client contracts, HR records). Requires encryption at rest and in transit.
+- Restricted: Highest sensitivity (source code, credentials, PII, health data). Requires explicit need-to-know access controls.
+
+2. ACCEPTABLE USE
+-----------------
+Company devices and systems may be used for legitimate business purposes. Limited personal use is acceptable as long as it does not interfere with work or violate this policy.
+
+Prohibited uses on company systems:
+- Accessing, storing, or transmitting illegal content.
+- Using company resources for personal financial gain or outside business activities.
+- Attempting to access systems or data beyond your authorized scope.
+- Installing unapproved software (see Software Request Policy).
+
+3. PASSWORD AND AUTHENTICATION REQUIREMENTS
+--------------------------------------------
+- All corporate accounts must use strong passwords (12+ characters, mixed case, numbers, symbols).
+- Passwords must be changed every 90 days.
+- Multi-factor authentication (MFA) is required for: VPN, email, cloud platforms, admin tools.
+- Passwords must not be shared with anyone, including IT staff.
+- IT will never ask for your password by email or phone — treat such requests as phishing.
+
+4. PHISHING AND SOCIAL ENGINEERING
+------------------------------------
+Employees are the first line of defense against phishing. Rules:
+- Do not click links or download attachments from unexpected or suspicious emails.
+- Verify wire transfer or payment requests by calling the requester using a known phone number (not one in the email).
+- Report suspicious emails using the "Report Phishing" button in Gmail or forward to security@company.com.
+- The security team conducts monthly phishing simulations. Employees who fail 3+ simulations in a year are required to complete additional training.
+
+5. DEVICE SECURITY
+-------------------
+- All company laptops must have: full-disk encryption enabled (FileVault on macOS, BitLocker on Windows), screen lock after 5 minutes of inactivity, and the latest OS security patches applied within 14 days of release.
+- MDM (Mobile Device Management) software is installed on all company devices. This allows IT to remotely wipe devices in case of theft.
+- Personal devices used for work email or company apps must be enrolled in MDM (BYOD policy). Contact IT for enrollment.
+
+6. NETWORK SECURITY
+--------------------
+- Use VPN (Cisco AnyConnect) whenever accessing company systems outside the office.
+- Do not use public Wi-Fi without VPN.
+- Do not connect unauthorized devices to the corporate network.
+
+7. DATA HANDLING
+-----------------
+- Confidential and Restricted data must not be stored on personal cloud storage (personal Google Drive, Dropbox, etc.).
+- Use company-approved storage: Google Workspace Drive (with appropriate sharing settings), or the internal file server (files.company.com).
+- Do not send Restricted data via email. Use the secure file transfer portal: secureshare.company.com.
+
+8. INCIDENT REPORTING
+----------------------
+Security incidents must be reported immediately:
+- Lost or stolen device: security@company.com and ext. 9111 (24/7 security line).
+- Suspected account compromise: ext. 9111 immediately.
+- Accidental data exposure (email sent to wrong person, file shared incorrectly): security@company.com within 1 hour.
+
+All security incidents are investigated. There is no penalty for good-faith reporting.
+
+9. THIRD-PARTY AND VENDOR ACCESS
+----------------------------------
+Vendors and contractors who need access to company systems must:
+- Sign a Data Processing Agreement (DPA) with Legal.
+- Be provisioned with time-limited, least-privilege access via IT.
+- Never share their access credentials with others.
+
+CONTACT
+-------
+IT Security: security@company.com
+24/7 Security Hotline: ext. 9111
+Compliance questions: compliance@company.com

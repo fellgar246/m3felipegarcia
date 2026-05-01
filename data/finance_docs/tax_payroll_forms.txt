@@ -1,0 +1,31 @@
+TAX WITHHOLDING, YEAR-END FORMS, AND EXPAT MATTERS
+====================================================
+
+Effective Date: January 1, 2025
+Department: Finance (Payroll Partnership)
+
+1. W-2 AND LOCAL FORMS
+-----------------------
+Year-end tax forms are distributed electronically by January 31. Employees must verify mailing addresses in the HR portal by December 15 to ensure timely postal delivery where e-delivery is not elected.
+
+2. WITHHOLDING ELECTIONS
+-------------------------
+Employees may update federal and state withholding allowances through the payroll self-service module. Changes take effect in the next pay cycle with two exceptions for urgent court-ordered garnishments processed within legal timelines.
+
+3. REMOTE WORK AND NEXUS
+-------------------------
+Employees who relocate must notify HR and Payroll at least 30 days before the move. Payroll determines whether state reciprocity agreements or additional employer registrations apply.
+
+Unauthorized work from high-risk international locations may violate export control and tax residency rules; consult Global Mobility before travel exceeding 30 days.
+
+4. EXPATRIATE AND INPAT PACKAGES
+--------------------------------
+Assignments longer than 12 months are coordinated through Global Mobility with tax equalization calculations prepared by the external provider.
+
+5. BENEFITS IMPUTATION
+----------------------
+Imputed income for employer-paid life premiums above IRS limits appears on pay stubs as a taxable earning line each pay period.
+
+6. CONTACT
+----------
+payroll@company.com for paycheck questions; global-mobility@company.com for assignment tax briefings.

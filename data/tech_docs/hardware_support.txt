@@ -1,0 +1,81 @@
+HARDWARE SUPPORT AND EQUIPMENT POLICY
+======================================
+
+IT Support — Hardware & Asset Management
+Last Updated: January 2025
+
+OVERVIEW
+--------
+This document covers how to request new hardware, report hardware issues, manage equipment when working remotely, and the company's asset management policies.
+
+STANDARD EQUIPMENT ALLOCATION
+-------------------------------
+Each employee receives a standard hardware bundle on their start date:
+- Laptop (see specs below based on role)
+- Power adapter
+- USB-C hub (for office docking)
+- Headset (Jabra Evolve2 30)
+- Security token (YubiKey 5)
+
+For office-based roles: An additional monitor, keyboard, and mouse are provided at the workstation.
+
+LAPTOP SPECIFICATIONS BY ROLE
+-------------------------------
+Engineering / Data roles:
+- 14" MacBook Pro, M3 Pro chip, 18 GB RAM, 512 GB SSD
+- Alternative: Dell XPS 15 (Windows), Intel Core i9, 32 GB RAM, 1 TB SSD
+
+Design roles:
+- 16" MacBook Pro, M3 Max chip, 36 GB RAM, 1 TB SSD
+
+Operations / Business roles:
+- 13" MacBook Air, M2 chip, 16 GB RAM, 256 GB SSD
+- Alternative: Dell Latitude 5540 (Windows), Intel Core i7, 16 GB RAM, 512 GB SSD
+
+REFRESH CYCLE
+--------------
+Laptops are refreshed every 3 years. Employees approaching the 3-year mark will be notified by IT and can choose their next device from the approved options for their role.
+
+REQUESTING ADDITIONAL OR REPLACEMENT HARDWARE
+----------------------------------------------
+To request hardware:
+1. Submit a request at: it.company.com/hardware-requests
+2. Select the hardware category and describe your need / business justification.
+3. Manager approval is required for requests above standard allocation.
+4. Processing time: 3–10 business days depending on availability.
+
+For urgent hardware failures (laptop won't boot, broken screen):
+- Contact IT Help Desk immediately: ext. 1000
+- A loaner device will be issued within 24 hours if available.
+
+HARDWARE ISSUES AND REPAIRS
+-----------------------------
+- Minor software issues: IT Help Desk can assist remotely via screen sharing.
+- Hardware faults within warranty: IT coordinates with the manufacturer for repair or replacement.
+- Physical damage (dropped laptop, liquid spill): File a report at it.company.com/hardware-report within 24 hours. Depending on the circumstances, repair costs may be charged to the employee.
+
+PERIPHERAL EQUIPMENT FOR REMOTE EMPLOYEES
+------------------------------------------
+Remote employees may request a one-time remote work stipend of $500 for home office setup (monitor, keyboard, mouse, desk accessories). Receipts must be submitted within 90 days of the start date via the expense system.
+
+For ongoing remote work peripherals, requests follow the standard hardware request process.
+
+EQUIPMENT RETURN POLICY
+------------------------
+All company equipment must be returned on or before the last day of employment. Failure to return equipment will result in the cost being deducted from the final paycheck (as permitted by local law).
+
+Return process:
+1. Wipe personal data from all devices before return.
+2. Bring equipment to IT (Floor 1) or ship via prepaid label (IT will send the label).
+3. Confirm handover by signing the equipment return form.
+
+Do NOT wipe the laptop — IT performs a certified data wipe process. Employees should back up personal data before returning.
+
+ASSET TRACKING
+---------------
+All company hardware is tracked in the IT asset management system. Employees are responsible for the equipment assigned to them. Lost equipment must be reported immediately to IT and your manager.
+
+SUPPORT
+-------
+Hardware requests: it.company.com/hardware-requests
+IT Help Desk: helpdesk@company.com | ext. 1000

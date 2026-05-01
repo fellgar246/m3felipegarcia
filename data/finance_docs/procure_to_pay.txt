@@ -1,0 +1,33 @@
+PROCURE-TO-PAY AND THREE-WAY MATCH
+=====================================
+
+Effective Date: January 1, 2025
+Department: Finance
+
+1. PURCHASE REQUISITIONS
+------------------------
+Employees create requisitions in the ERP for goods and services over USD 1,000. Requisitions route for budget holder approval based on GL account and cost center.
+
+Catalog items with pre-negotiated pricing may skip secondary sourcing approval.
+
+2. PURCHASE ORDERS
+------------------
+Approved requisitions generate purchase orders (POs) transmitted to vendors via EDI or email. Employees must reference the PO number on all inbound communications.
+
+3. RECEIVING
+------------
+Receiving must be recorded in the system within three business days of delivery for non-inventory items, or per warehouse procedures for stocked materials.
+
+4. THREE-WAY MATCH
+------------------
+Invoices are paid only when PO, receipt, and invoice quantities and prices match within tolerance rules (default 2% price variance or USD 100, whichever is greater).
+
+Unmatched invoices route to Accounts Payable exception queues investigated within SLA.
+
+5. PAYMENT TERMS
+----------------
+Standard net-30 applies unless contractually specified otherwise. Early payment discounts must be evaluated against working cash targets by Treasury.
+
+6. CONTACT
+----------
+procurement@company.com for vendor onboarding; ap-help@company.com for invoice status.

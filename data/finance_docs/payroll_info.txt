@@ -1,0 +1,94 @@
+PAYROLL INFORMATION AND FAQ
+============================
+
+Finance Department — Payroll
+Last Updated: January 2025
+
+OVERVIEW
+--------
+This document answers common questions about payroll schedules, payslips, tax forms, and how to update your banking or personal information.
+
+PAYROLL SCHEDULE
+-----------------
+Payroll is processed monthly on the last business day of each month.
+
+Example 2025 pay dates:
+- January: January 31
+- February: February 28
+- March: March 31
+- April: April 30
+- May: May 30
+- June: June 30
+- July: July 31
+- August: August 29
+- September: September 30
+- October: October 31
+- November: November 28
+- December: December 31
+
+Funds typically appear in your bank account on the pay date or the next business day depending on your bank's processing time.
+
+NEW EMPLOYEES — FIRST PAYCHECK
+--------------------------------
+If you started on or before the 15th of the month, your first paycheck will include all wages for that month.
+If you started after the 15th, your first paycheck will cover only the days worked in that month. The following month's paycheck will be a full month.
+
+Example: Start date March 20 → March paycheck covers March 20–31 (11 days). April paycheck covers the full month.
+
+PAYSLIPS
+---------
+Monthly payslips are available in the Payroll portal: payroll.company.com
+- Payslips are uploaded on or before the pay date.
+- Payslips are retained in the portal for a minimum of 7 years.
+- To download a payslip: log in → "My Pay" → select the month → "Download PDF."
+
+UPDATING BANK DETAILS
+----------------------
+To change the bank account your salary is paid into:
+1. Log into payroll.company.com
+2. Go to "My Profile" → "Banking Information."
+3. Enter your new account details and click Save.
+4. Changes submitted before the 20th of the month take effect that month.
+5. Changes submitted after the 20th take effect the following month.
+6. A confirmation email will be sent to your work email.
+
+SALARY DEDUCTIONS
+------------------
+Your gross salary will have the following deductions:
+- Federal and State income tax (withholding based on your W-4 on file).
+- FICA: Social Security (6.2% up to wage base) and Medicare (1.45%).
+- Health, dental, vision insurance premiums (your employee share).
+- 401(k) contributions (your elected percentage).
+- FSA / HSA contributions (if enrolled).
+
+Your payslip clearly shows gross pay, each deduction line, and net pay.
+
+TAX FORMS
+----------
+- W-2 (annual): Available in the Payroll portal by January 31 of the following year.
+- W-4 (withholding elections): Update at any time via payroll.company.com → "Tax Forms."
+- 1099 (contractors only): Issued by January 31 for contractors paid over $600 in the prior year.
+
+For questions about tax withholding, consult a personal tax advisor. Payroll can only confirm what is on file — they cannot give personal tax advice.
+
+OVERTIME AND ADDITIONAL COMPENSATION
+--------------------------------------
+Non-exempt employees: Overtime (over 40 hours/week) is paid at 1.5× the regular hourly rate. Time must be approved by your manager before it is worked (not retroactively).
+
+Exempt employees: Typically not eligible for overtime pay. Confirm your classification with HR.
+
+Bonuses, commissions, and stock options are governed by separate agreements and are paid on different schedules (quarterly or annually depending on the plan).
+
+PAYROLL ERRORS
+---------------
+If you believe there is an error in your paycheck:
+1. Email payroll@company.com within 5 business days of the pay date.
+2. Describe the discrepancy with supporting details (expected vs. received amount, dates worked, etc.).
+3. Payroll will investigate within 5 business days.
+4. Confirmed errors are corrected in the next payroll run or via off-cycle payment if the amount is significant (over $500).
+
+CONTACT
+-------
+Payroll portal: payroll.company.com
+Payroll email: payroll@company.com | ext. 1400
+Payroll team hours: Monday–Friday, 9 AM – 5 PM

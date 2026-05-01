@@ -1,0 +1,33 @@
+DEVELOPER TOOLS, CI/CD ACCESS, AND REPOSITORY STANDARDS
+=========================================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. SOURCE CODE HOSTING
+----------------------
+Application code must reside in the enterprise Git organization. Personal repositories may not store proprietary source code or production secrets.
+
+2. BRANCH PROTECTION
+--------------------
+Default branches require pull request review from at least one code owner and passing status checks before merge. Force-push is disabled.
+
+3. SECRETS IN PIPELINES
+-----------------------
+CI variables referencing API keys must use masked, protected scopes aligned to protected branches. Rotation is mandatory every 90 days for high-privilege tokens.
+
+4. CONTAINER REGISTRY
+----------------------
+Production images are built from approved base images scanned for CVEs critical and high at build time. Failures block promotion unless overridden by the VP Engineering with a dated exception.
+
+5. EPHEMERAL ENVIRONMENTS
+--------------------------
+Preview environments for pull requests automatically expire after 72 hours to control cloud spend.
+
+6. ARTIFACT RETENTION
+----------------------
+Build artifacts are retained 90 days unless tagged as a release candidate; legal holds extend retention automatically when cases are opened.
+
+7. CONTACT
+----------
+dev-platform@company.com for pipeline templates; security-ops@company.com for secret scanning alerts.

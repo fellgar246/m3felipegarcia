@@ -1,0 +1,65 @@
+EMPLOYEE ONBOARDING GUIDE
+==========================
+
+Welcome to the Company! This guide covers everything you need to get started in your first 30 days.
+
+WEEK 1 — YOUR FIRST DAYS
+--------------------------
+Day 1:
+- Arrive at reception at 9:00 AM. Bring a government-issued ID for badge processing.
+- You will meet your HR onboarding buddy who will guide you through the day.
+- Complete I-9 and tax forms with HR (HR room is on Floor 2, Building A).
+- Collect your laptop from IT (IT Help Desk, Floor 1). Your equipment includes: laptop, power adapter, headset, and security token.
+- Your manager will walk you through your team's communication channels (Slack, email, video conferencing).
+
+Day 2–3:
+- Complete mandatory online training modules on the Learning Management System (lms.company.com):
+  * Information Security Awareness (required within 3 days)
+  * Code of Conduct & Ethics (required within 5 days)
+  * Data Privacy & GDPR Basics (required within 5 days)
+- Set up your development environment with guidance from your team lead.
+
+Day 4–5:
+- Attend the New Employee Orientation session run by HR every Friday at 10:00 AM.
+- Meet with your manager for your 30-60-90 day plan discussion.
+- Request access to any systems you need via the IT portal (it.company.com/access-requests).
+
+WEEK 2–4 — SETTLING IN
+------------------------
+- Shadow team members to understand workflows.
+- Complete any remaining mandatory training.
+- Attend your first 1-on-1 with your manager (should be scheduled weekly for the first 3 months).
+- Join team rituals: standups, sprint planning, retrospectives.
+
+SYSTEMS AND ACCOUNTS
+---------------------
+All accounts are provisioned automatically when your HR record is created:
+- Company email (Google Workspace): firstname.lastname@company.com
+- Slack workspace: company.slack.com
+- Jira project management: jira.company.com
+- GitHub organization: github.com/company-org
+
+For additional access, submit a request on the IT portal with your manager's approval.
+
+PAYROLL AND BENEFITS SETUP
+----------------------------
+- Log into the Payroll portal (payroll.company.com) within your first 3 days to set up bank details.
+- Enroll in health insurance, dental, and vision plans within your first 30 days via benefits.company.com.
+- If you miss the 30-day enrollment window, you must wait for the next open enrollment period (November).
+
+HR CONTACTS
+------------
+Your HR Business Partner: hr-bp@company.com
+IT Help Desk: helpdesk@company.com or ext. 1000
+Payroll: payroll@company.com
+
+FREQUENTLY ASKED QUESTIONS
+----------------------------
+Q: When will I receive my first paycheck?
+A: Payroll is processed on the last business day of each month. If you started after the 15th, your first full paycheck will be on the last day of the following month.
+
+Q: Can I work remotely during my first month?
+A: New employees are expected to be on-site for the first 30 days to facilitate onboarding. Exceptions require manager and HR approval.
+
+Q: How do I get office parking?
+A: Parking permits are issued by Facilities. Email facilities@company.com with your vehicle details.

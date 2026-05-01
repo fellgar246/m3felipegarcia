@@ -1,0 +1,33 @@
+NETWORK ACCESS, WIFI, AND REMOTE CONNECTIVITY
+===============================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. OFFICE WIFI SSIDS
+--------------------
+Corporate wireless networks use WPA3-Enterprise with certificate-based or directory authentication. A separate guest SSID provides internet-only access for visitors; guest credentials expire after 24 hours.
+
+Do not share employee Wi-Fi credentials with contractors without IT provisioning a sponsor-approved guest account.
+
+2. WIRED PORTS
+--------------
+Desk Ethernet ports authenticate via 802.1X. Unauthenticated devices are placed in a remediation VLAN with limited access until registered.
+
+3. SPLIT TUNNELING AND VPN
+--------------------------
+Remote access VPN uses split tunneling for approved video conferencing traffic to reduce latency. All routes to internal RFC1918 ranges and SaaS admin consoles traverse the tunnel.
+
+Bulk data transfers to cloud storage providers must use approved sync clients configured by IT, not personal consumer accounts.
+
+4. FIREWALL CHANGE REQUESTS
+-----------------------------
+Application owners submit firewall rules through the change management tool. Emergency changes follow the ITIL expedited path with executive notification.
+
+5. NETWORK OUTAGES
+------------------
+Status updates are posted on status.internal.company.com. Severity-1 incidents activate the bridge line documented in the IT major incident playbook.
+
+6. CONTACT
+----------
+network@company.com for connectivity design questions; helpdesk@company.com for day-to-day access issues.

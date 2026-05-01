@@ -1,0 +1,67 @@
+TIME TRACKING, ATTENDANCE, AND OVERTIME CLASSIFICATION
+========================================================
+
+Effective Date: January 1, 2025
+Department: Human Resources
+
+1. RECORDING WORK TIME
+----------------------
+Non-exempt employees must record start, end, and meal break times daily in the workforce management system within three business days. Retroactive edits beyond 14 days require payroll approval.
+
+Exempt employees record time only when required for client billing or grant reporting under specific programs.
+
+2. MANAGER APPROVAL
+--------------------
+Managers must approve timesheets by 09:00 on the Monday following the pay period close. Repeated late approvals may delay payroll processing for the entire cost center.
+
+3. OVERTIME ELIGIBILITY
+-------------------------
+Overtime is paid at 1.5 times the regular rate for hours worked beyond 40 in a workweek (or as required by local law). Comp time in lieu of cash overtime is not permitted except where explicitly allowed by statute and pre-approved by HR.
+
+4. ON-CALL AND CALLBACK
+-----------------------
+On-call stipends follow the engineering and operations addendum. Hours spent responding to production incidents count as time worked when the employee is actively engaged beyond de minimis interruptions.
+
+5. MEAL AND REST BREAKS
+-------------------------
+Meal breaks of at least 30 minutes uninterrupted must be recorded when required by jurisdiction. Short paid rest breaks are provided according to local posters.
+
+6. AUDITS
+----------
+Payroll conducts random audits quarterly. Patterns suggesting off-the-clock work trigger mandatory refresher training for managers.
+
+7. CONTACT
+----------
+timekeeping@company.com for system issues; hr@company.com for classification questions.
+
+REMOTE WORK ELIGIBILITY AND EQUIPMENT STIPEND
+==============================================
+
+Effective Date: January 1, 2025
+Department: Human Resources
+
+1. HYBRID SCHEDULES
+-------------------
+Eligible roles may work up to three days per week remotely with manager agreement, subject to client-site requirements and regional regulations.
+
+Core collaboration days (typically Tuesday–Thursday) may be designated at the department level with 30 days' notice.
+
+2. HOME OFFICE STIPEND
+-----------------------
+First-time remote-eligible employees receive a one-time USD 500 ergonomics stipend for chair, desk, or monitor purchases through the approved vendor catalog.
+
+3. INSURANCE OF HOME EQUIPMENT
+-------------------------------
+Company-issued equipment remains company property. Personal equipment used for work is not covered by the employer's property policy; employees should verify renter's or homeowner's coverage.
+
+4. WORKERS' COMPENSATION
+-------------------------
+Injuries occurring in the home workplace during documented work hours may be compensable. Employees must report within 24 hours using the incident form in the HR portal.
+
+5. DATA SECURITY AT HOME
+-------------------------
+Remote employees must use VPN for internal resources, lock screens when away, and prohibit household members from using corporate devices.
+
+6. CONTACT
+----------
+remote-work@company.com for policy updates; facilities@company.com for office hoteling.

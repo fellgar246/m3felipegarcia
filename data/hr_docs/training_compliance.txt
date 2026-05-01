@@ -1,0 +1,44 @@
+TRAINING, COMPLIANCE, AND PROFESSIONAL DEVELOPMENT
+====================================================
+
+Effective Date: January 1, 2025
+Department: Human Resources
+
+1. MANDATORY ANNUAL TRAINING
+----------------------------
+All employees must complete the following courses each calendar year through the learning management system (LMS):
+
+- Code of conduct and anti-harassment (refresher)
+- Information security and phishing awareness
+- Data privacy and handling of personal information
+- Workplace health and safety fundamentals
+
+New hires must complete the full onboarding curriculum within 30 days of their start date. Managers are responsible for verifying completion for their direct reports.
+
+2. ROLE-SPECIFIC CERTIFICATIONS
+---------------------------------
+Certain roles require additional certifications (for example, export control, financial controls, or software handling). HR publishes a role-to-certification matrix each January. Employees in scope receive automated LMS assignments with completion deadlines.
+
+Failure to complete mandated certifications by the due date may result in restricted system access until requirements are satisfied.
+
+3. PROFESSIONAL DEVELOPMENT BUDGET
+-----------------------------------
+Each employee has an annual professional development allowance of USD 1,500 (or local currency equivalent) for approved courses, conferences, and professional memberships.
+
+Pre-approval from the employee's manager and a brief business justification in the HR portal are required before reimbursement. Unused amounts do not typically roll over unless documented in writing by HR.
+
+4. INTERNAL MENTORING AND JOB SHADOWING
+----------------------------------------
+Employees may request up to 40 hours per year of paid time for internal mentoring or job shadowing aligned with a documented development plan agreed with their manager.
+
+5. COMPLIANCE AUDITS
+---------------------
+HR and Internal Audit may sample training completion records. Managers must remedy overdue training within 10 business days of notification.
+
+6. RECORD RETENTION
+--------------------
+Training completion records are retained for seven years for regulatory and litigation hold purposes.
+
+7. CONTACT
+----------
+training@company.com for curriculum issues; hr@company.com for policy exceptions.

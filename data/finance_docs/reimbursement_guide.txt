@@ -1,0 +1,86 @@
+REIMBURSEMENT GUIDE — STEP BY STEP
+====================================
+
+Finance Department — Employee Guide
+Last Updated: February 2025
+
+This guide walks you through the complete process of submitting and tracking a reimbursement request.
+
+BEFORE YOU INCUR THE EXPENSE
+------------------------------
+1. Check if the expense is covered by policy (see Expense Policy document).
+2. Get pre-approval from your manager if the expense is over $100.
+3. Keep all receipts — digital or physical. Take photos of paper receipts immediately.
+
+A receipt must show: vendor name, date, itemized list of purchases, total amount, and payment method.
+
+STEP-BY-STEP SUBMISSION
+-------------------------
+Step 1 — Log in to the expense portal
+- URL: expenses.company.com
+- Use your corporate Google account (SSO).
+
+Step 2 — Create a new expense report
+- Click "+ New Expense Report."
+- Give it a descriptive title: e.g., "NYC Client Visit – March 2025" or "Team Lunch Q1 Planning."
+- Select the period (month/year).
+
+Step 3 — Add individual expenses
+For each expense:
+a. Click "+ Add Expense."
+b. Select category (Travel, Meals, Office Supplies, etc.).
+c. Enter: date, amount, currency, vendor/merchant name.
+d. Write a brief business justification (1–2 sentences describing the purpose).
+e. Upload receipt (PNG, JPG, or PDF accepted, max 10 MB per file).
+f. Select the correct cost center (your department code — ask your manager if unsure).
+
+Step 4 — Review and submit
+- Review the total. Cross-check against your own receipts.
+- Click "Submit for Approval."
+- Your manager receives an email notification automatically.
+
+TRACKING YOUR REIMBURSEMENT
+-----------------------------
+After submission, the report status can be:
+- Pending Manager Approval: Your manager has not yet reviewed.
+- Pending Finance Review: Finance is verifying the expense.
+- Approved – Processing: Passed all approvals, in the payment run.
+- Paid: Reimbursed to your bank account (check your pay stub for confirmation).
+- Returned: Requires more information. You will receive a comment explaining what is needed.
+
+You can view all your reports and their status at: expenses.company.com/my-reports
+
+COMMON REJECTION REASONS AND HOW TO FIX THEM
+----------------------------------------------
+Rejection: "Missing receipt"
+→ Attach the receipt and resubmit. For lost receipts over $25, submit a Missing Receipt Affidavit form (available on the portal).
+
+Rejection: "Insufficient business purpose"
+→ Edit the description to include: who attended, what was discussed, which client or project this relates to.
+
+Rejection: "Exceeds policy limit"
+→ Check the Expense Policy. If the expense was genuinely required, ask your manager to add a pre-approval note and resubmit with explanation.
+
+Rejection: "Wrong cost center"
+→ Correct the cost center code and resubmit. Your manager or Finance can confirm the right code.
+
+INTERNATIONAL EXPENSES
+------------------------
+If you paid in a foreign currency:
+- Enter the amount in the original currency and select the currency from the dropdown.
+- The system uses the exchange rate on the transaction date (sourced from XE.com).
+- You will be reimbursed in your local currency.
+- If you paid with a personal card, include any foreign transaction fees — these are reimbursable.
+
+CASH ADVANCES
+--------------
+For significant travel expenses, you may request a cash advance up to $2,000:
+1. Submit a Cash Advance Request at least 10 business days before travel: finance.company.com/cash-advance
+2. Requires manager approval and Finance processing.
+3. After travel, submit a reconciliation expense report within 15 days.
+4. Unused advance amounts must be returned to Finance.
+
+CONTACT
+-------
+Expense portal: expenses.company.com
+Finance helpdesk: finance@company.com | ext. 1300

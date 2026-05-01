@@ -1,0 +1,72 @@
+ANNUAL BUDGET PROCESS
+======================
+
+Finance Department — Planning & Analysis
+Last Updated: October 2024
+
+OVERVIEW
+--------
+This document describes how the company's annual budget is planned, submitted, reviewed, and approved. Understanding this process helps managers and team leads participate effectively and ensure their teams are adequately resourced.
+
+BUDGET CALENDAR
+---------------
+The annual budget cycle runs from September to December for the following fiscal year (January 1 – December 31).
+
+Key dates:
+- September 1: Finance distributes departmental budget templates and guidelines.
+- September 15: Initial headcount and operational expense requests due from all managers.
+- September 30: Finance consolidates departmental inputs and shares preliminary totals with CFO.
+- October 1–15: Top-down guidance meetings — CFO provides targets and constraints per department.
+- October 16–31: Revision period — managers update requests to align with guidance.
+- November 1–10: Budget review meetings (each department presents to Finance + CFO).
+- November 15: Final budget submitted to CEO and Board.
+- December 1: Board approval target.
+- December 15: Approved budgets distributed to managers in the finance system.
+- January 1: New fiscal year begins; budgets are active.
+
+BUDGET COMPONENTS
+-----------------
+Operational Expenses (OpEx):
+- Headcount costs (salaries, benefits, recruiting fees).
+- Software and SaaS subscriptions.
+- Office and facilities costs.
+- Travel and entertainment.
+- Marketing and events.
+- Professional services (legal, consulting, auditors).
+- Training and development.
+
+Capital Expenses (CapEx):
+- Hardware purchases over $2,500.
+- Infrastructure investments.
+- Leasehold improvements.
+
+HOW TO SUBMIT YOUR DEPARTMENT BUDGET
+--------------------------------------
+1. Download the budget template from: finance.company.com/budget-templates
+2. Fill in:
+   a. Headcount plan: current headcount, planned new hires (role, start month, cost estimate), planned departures.
+   b. OpEx items: category, vendor, monthly or annual cost, justification.
+   c. CapEx items (if any): description, total cost, expected useful life.
+3. Submit the completed template to finance@company.com by September 15.
+4. Your Finance Business Partner will schedule a review call to discuss.
+
+BUDGET MODIFICATIONS DURING THE YEAR
+--------------------------------------
+Once approved, budgets may be modified via:
+- Budget Reforecast: Done quarterly (March, June, September). Managers submit changes through the FP&A system.
+- Out-of-Cycle Budget Request: For urgent, unplanned needs over $10,000. Submit to finance@company.com with business case, CFO approval required.
+- Budget Transfers: Move budget between line items within the same department — manager approval only, Finance is notified.
+- New Headcount Request: Any new hire not in the approved budget requires VP + Finance + CEO approval regardless of amount.
+
+BUDGET TRACKING
+----------------
+Managers can view real-time budget vs. actuals in the finance dashboard: finance.company.com/dashboard
+- Dashboard refreshes daily.
+- Variance alerts: Automatic email if a budget line is projected to exceed by 10% or more.
+
+FP&A CONTACTS
+--------------
+Each department has a dedicated Finance Business Partner (FBP) who supports budget planning and tracking. To find your FBP, visit the Finance team page on the company intranet or email finance@company.com.
+
+General FP&A team: fpa@company.com
+Budget portal: finance.company.com

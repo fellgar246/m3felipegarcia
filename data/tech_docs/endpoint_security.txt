@@ -1,0 +1,33 @@
+ENDPOINT SECURITY AND DEVICE ENCRYPTION
+=========================================
+
+Effective Date: January 1, 2025
+Department: Information Technology
+
+1. MOBILE DEVICE MANAGEMENT (MDM)
+---------------------------------
+Company-issued laptops and mobile phones must remain enrolled in the corporate MDM profile. Removing MDM, jailbreaking, or rooting a device violates policy and may trigger automatic wipe of corporate data.
+
+Personally owned devices may access email only through the approved containerized app when BYOD is enabled for the employee's region.
+
+2. FULL-DISK ENCRYPTION
+------------------------
+All endpoints must run full-disk encryption (BitLocker on Windows, FileVault on macOS). Recovery keys are escrowed to IT. Employees must not disable encryption without a written exception.
+
+3. PATCHING AND RESTART POLICIES
+---------------------------------
+Critical security patches may be force-installed during maintenance windows with 48 hours' notice except in active emergency response. Employees should save work before scheduled restarts.
+
+Deferring more than three consecutive patch cycles without a ticket may result in network quarantine until the device is compliant.
+
+4. ANTIVIRUS AND EDR
+---------------------
+Endpoint detection and response (EDR) agents must remain active. Tampering with agents is prohibited. False positives should be reported to IT Security with the detection ID.
+
+5. LOST OR STOLEN DEVICES
+--------------------------
+Report lost or stolen devices immediately through the after-hours security hotline. IT can remotely lock or wipe corporate partitions on enrolled devices.
+
+6. CONTACT
+----------
+security-ops@company.com for endpoint alerts; helpdesk@company.com for enrollment help.

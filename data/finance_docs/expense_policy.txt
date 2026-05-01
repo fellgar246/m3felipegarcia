@@ -1,0 +1,84 @@
+EXPENSE AND REIMBURSEMENT POLICY
+==================================
+
+Finance Department
+Effective Date: January 1, 2025
+
+OVERVIEW
+--------
+This policy establishes the rules for incurring, reporting, and reimbursing business expenses. All expenses must be pre-approved where required, properly documented, and submitted in a timely manner.
+
+1. GENERAL PRINCIPLES
+----------------------
+- Expenses must be reasonable, necessary, and directly related to business activities.
+- Employees should seek the most cost-effective option that meets business needs.
+- Personal expenses may not be mixed with business expenses.
+- Falsifying expense reports is grounds for immediate termination and may result in legal action.
+
+2. APPROVAL REQUIREMENTS
+-------------------------
+- Expenses under $100: No pre-approval required. Submit within 30 days.
+- Expenses $100–$500: Manager approval required before incurring the expense (or submit within 5 days with justification if urgent).
+- Expenses over $500: Manager + Finance approval required before the expense.
+- Expenses over $5,000: VP-level approval required.
+
+3. EXPENSE CATEGORIES AND LIMITS
+----------------------------------
+Travel:
+- Economy class for flights under 6 hours. Business class for 6+ hours with VP approval.
+- Hotel: Up to $250/night in major cities, $175/night elsewhere. Exceptions require Finance approval.
+- Ground transport: Uber/Lyft allowed. Personal vehicle: reimbursed at IRS standard mileage rate ($0.67/mile for 2025).
+- Daily meals while traveling: Up to $75/day (no receipt required for amounts under $25/meal).
+
+Meals and Entertainment:
+- Team lunch: Up to $25/person.
+- Client entertainment: Up to $100/person. Requires list of attendees and business purpose.
+- Team dinner / offsite: Up to $75/person with manager pre-approval.
+- Alcohol: Reimbursable during client entertainment (included in the per-person limit) but not for internal team meals.
+
+Office and Equipment:
+- Home office supplies (remote employees): Up to $50/month, no prior approval needed.
+- Books, subscriptions, online courses (personal professional development): Up to $1,500/year (see also the L&D budget in the Benefits Guide).
+- Conference registration: Requires manager approval. Travel expenses follow standard travel rules.
+
+4. SUBMITTING EXPENSE REPORTS
+-------------------------------
+All expenses must be submitted through the expense portal: expenses.company.com
+
+Steps:
+1. Log in with your corporate credentials.
+2. Create a new expense report. Attach receipts for all expenses over $25.
+3. Select the appropriate expense category and cost center.
+4. Add a brief description of the business purpose for each item.
+5. Submit to your manager for approval.
+
+Deadlines:
+- Regular expenses: Submit within 30 days of the expense date.
+- Year-end (December expenses): Must be submitted by January 10 for current year accounting.
+- Late submissions (>30 days) require Finance manager approval and may be denied.
+
+5. REIMBURSEMENT TIMELINE
+--------------------------
+- Approved expense reports are processed within 7–10 business days.
+- Reimbursements are paid via direct deposit to the bank account on file in the Payroll system.
+- International employees: reimbursements may take up to 15 business days due to currency conversion.
+
+6. CORPORATE CREDIT CARD
+-------------------------
+Employees who frequently travel or have significant business expenses may apply for a corporate credit card. Apply at: finance.company.com/corporate-card. Requires manager sponsorship. Card holders must submit expense reports monthly (by the 5th of each month for prior month charges).
+
+7. NON-REIMBURSABLE EXPENSES
+------------------------------
+The following are NOT reimbursable:
+- Personal items (clothing, personal toiletries beyond basic travel necessities).
+- Traffic or parking violations, speeding fines.
+- Loss or damage to personal items during travel.
+- Expenses incurred by a spouse, partner, or family member (unless a business reason is documented).
+- Upgrades paid personally on company-bought tickets.
+- Entertainment expenses without a documented business purpose and attendee list.
+
+CONTACT
+-------
+Finance: finance@company.com
+Expense portal: expenses.company.com
+Corporate card applications: finance.company.com/corporate-card
